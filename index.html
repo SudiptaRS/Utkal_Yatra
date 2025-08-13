@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Utkal Yatra — Odisha: A Journey through Time and Spirit</title>
+  <link rel="icon" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google Maps JS + Places -->
+  <script async
+    src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&libraries=places&loading=async&callback=initUtkalYatra">
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="assets/logo.png" alt="Utkal Yatra logo" />
+      <div class="titles">
+        <h1>Utkal <span>Yatra</span></h1>
+        <p>Odisha: A Journey through Time and Spirit</p>
+      </div>
+    </div>
+    <div class="controls">
+      <select id="districtSelect" title="Choose a district">
+        <option value="" disabled selected>Select a district…</option>
+      </select>
+      <input id="keywordInput" placeholder="Search keyword (e.g., waterfall, cave)" />
+      <button id="searchBtn" class="primary">Search</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="map"></div>
+    <aside id="panel">
+      <div class="tabs">
+        <button class="tab active" data-tab="popular">Popular</button>
+        <button class="tab" data-tab="hidden">Hidden Gems</button>
+      </div>
+      <div id="results">
+        <ul id="popularList" class="result-list"></ul>
+        <ul id="hiddenList" class="result-list hidden"></ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <small>
+      Built for Internet Web Programming project • Data: Google Places, Wikipedia • © Utkal Yatra
+    </small>
+  </footer>
+
+  <!-- Marker clustering (official utility) -->
+  <script src="https://unpkg.com/@googlemaps/markerclusterer/dist/index.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
